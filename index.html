@@ -1,0 +1,1629 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BODY SHIFT Online | 自宅で本気で変わる、オンラインパーソナルトレーニング</title>
+<meta name="description" content="自宅から専属トレーナーのマンツーマン指導が受けられるオンラインパーソナルトレーニング「BODY SHIFT Online」。科学的根拠に基づいたプログラムで、忙しい40代でも無理なく体が変わります。今なら無料カウンセリング実施中。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1A2B4C;
+    --navy-light: #3D5480;
+    --white: #FFFFFF;
+    --bg-soft: #F7F8FA;
+    --accent: #E67E22;
+    --accent-light: #F2954A;
+    --text: #1C1C1C;
+    --text-muted: #6B7280;
+    --radius: 6px;
+    --section-pad: clamp(64px, 10vw, 140px);
+  }
+
+  * { box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 300;
+    color: var(--text);
+    line-height: 1.9;
+    background: var(--white);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img { max-width: 100%; display: block; }
+
+  h1, h2, h3, h4 {
+    font-weight: 900;
+    color: var(--navy);
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  p { margin: 0; }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  .section {
+    padding: var(--section-pad) 0;
+  }
+
+  .section-head {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto clamp(40px, 6vw, 72px);
+  }
+
+  .section-head .eyebrow {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: #CCCCCC;
+    margin-bottom: 12px;
+  }
+
+  .section-head h2 {
+    font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+    letter-spacing: 0.02em;
+  }
+
+  .section-head p {
+    margin-top: 18px;
+    color: var(--text-muted);
+    font-weight: 300;
+  }
+
+  /* ---------- CTAボタン ---------- */
+  .btn-cta {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--white);
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.04em;
+    padding: 18px 44px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: 0 6px 16px rgba(230, 126, 34, 0.25);
+  }
+
+  .btn-cta:hover,
+  .btn-cta:focus-visible {
+    background: var(--accent-light);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(230, 126, 34, 0.35);
+  }
+
+  .btn-cta:active {
+    transform: translateY(-1px);
+  }
+
+  /* ---------- フェードイン ---------- */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(26px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+  }
+
+  .fade-in.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ---------- ヘッダーロゴ ---------- */
+  .brand-mark {
+    position: absolute;
+    top: 28px;
+    left: 24px;
+    z-index: 3;
+    color: var(--white);
+    font-weight: 900;
+    font-size: 1.1rem;
+    letter-spacing: 0.06em;
+  }
+
+  /* ---------- ヘッダーナビゲーション ---------- */
+  .site-nav {
+    position: absolute;
+    top: 20px;
+    right: 24px;
+    z-index: 4;
+  }
+
+  .nav-toggle {
+    display: none;
+    position: relative;
+    z-index: 6;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background: rgba(255, 255, 255, 0.14);
+    border: none;
+    border-radius: 6px;
+    color: var(--white);
+    font-size: 1.3rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .nav-list {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nav-list a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    transition: color 0.2s ease;
+  }
+
+  .nav-list a:hover,
+  .nav-list a:focus-visible {
+    color: var(--accent-light);
+  }
+
+  .nav-list .nav-cta {
+    background: var(--accent);
+    padding: 10px 20px;
+    border-radius: 999px;
+    font-weight: 700;
+  }
+
+  @media (max-width: 768px) {
+    .nav-toggle {
+      display: flex;
+    }
+
+    .nav-list {
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 100vh;
+      width: min(78vw, 320px);
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 28px;
+      background: var(--navy);
+      padding: 100px 32px 40px;
+      transform: translateX(100%);
+      transition: transform 0.3s ease;
+      z-index: 5;
+    }
+
+    .nav-list.is-open {
+      transform: translateX(0);
+    }
+
+    .nav-list a {
+      font-size: 1.05rem;
+    }
+  }
+
+  /* ---------- ファーストビュー ---------- */
+  .hero {
+    position: relative;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("assets/images/hero-bg.png");
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(10, 18, 34, 0.5);
+  }
+
+  .hero-inner {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: var(--white);
+    padding: 120px 24px 60px;
+    max-width: 760px;
+  }
+
+  .hero-inner .eyebrow {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: #CCCCCC;
+    margin-bottom: 20px;
+  }
+
+  .hero-inner h1 {
+    color: var(--white);
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    letter-spacing: 0.02em;
+    margin-bottom: 24px;
+  }
+
+  .hero-inner .lead {
+    font-weight: 300;
+    font-size: clamp(1rem, 2vw, 1.15rem);
+    line-height: 1.9;
+    color: rgba(255, 255, 255, 0.92);
+    margin-bottom: 40px;
+  }
+
+  .hero-stats {
+    margin-top: 56px;
+    display: flex;
+    justify-content: center;
+    gap: clamp(28px, 6vw, 72px);
+    flex-wrap: wrap;
+  }
+
+  .hero-stats .stat-num {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    font-weight: 900;
+    color: var(--white);
+    letter-spacing: 0.02em;
+  }
+
+  .hero-stats .stat-label {
+    margin-top: 6px;
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.8);
+  }
+
+  /* ---------- ファーストビュー直下の実績バッジ ---------- */
+  .stats-bar {
+    background: var(--white);
+    border-bottom: 1px solid rgba(26, 43, 76, 0.08);
+    padding: 32px 0;
+  }
+
+  .stats-bar-inner {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: clamp(20px, 5vw, 56px);
+    flex-wrap: wrap;
+  }
+
+  .stat-badge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 clamp(12px, 2.5vw, 28px);
+    position: relative;
+  }
+
+  .stat-badge:not(:first-child)::before {
+    content: "";
+    position: absolute;
+    left: calc(-1 * clamp(10px, 2.5vw, 28px));
+    top: 8px;
+    bottom: 8px;
+    width: 1px;
+    background: rgba(26, 43, 76, 0.12);
+  }
+
+  .stat-badge .num {
+    font-size: clamp(1.5rem, 3.2vw, 2rem);
+    font-weight: 900;
+    color: var(--navy);
+    letter-spacing: 0.02em;
+  }
+
+  .stat-badge .label {
+    margin-top: 4px;
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--text-muted);
+  }
+
+  /* ---------- 悩み共感 ---------- */
+  .pain { background: var(--bg-soft); }
+
+  .pain-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .pain-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 32px 28px;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    box-shadow: 0 4px 20px rgba(26, 43, 76, 0.06);
+  }
+
+  .pain-card .mark {
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(26, 43, 76, 0.08);
+    color: var(--navy);
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .pain-card p {
+    font-weight: 400;
+    color: var(--text);
+  }
+
+  /* ---------- サービス紹介 ---------- */
+  .service-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: center;
+  }
+
+  .service-layout img {
+    border-radius: var(--radius);
+    box-shadow: 0 16px 40px rgba(26, 43, 76, 0.12);
+  }
+
+  .service-points {
+    margin-top: 32px;
+    display: grid;
+    gap: 20px;
+  }
+
+  .service-point {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .service-point .num {
+    flex: none;
+    font-weight: 900;
+    color: var(--navy);
+    font-size: 1.1rem;
+  }
+
+  .service-point h4 {
+    font-size: 1.02rem;
+    margin-bottom: 6px;
+  }
+
+  .service-point p {
+    color: var(--text-muted);
+    font-weight: 300;
+    font-size: 1rem;
+  }
+
+  /* ---------- 選ばれる理由 ---------- */
+  .reasons-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .reason-card {
+    background: var(--white);
+    border: 1px solid rgba(26, 43, 76, 0.08);
+    border-radius: var(--radius);
+    padding: 36px 24px;
+    text-align: center;
+  }
+
+  .reason-card .icon {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: var(--navy);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 1.2rem;
+  }
+
+  .reason-card h3 {
+    font-size: 1.02rem;
+    margin-bottom: 12px;
+  }
+
+  .reason-card p {
+    font-size: 1rem;
+    color: var(--text-muted);
+    font-weight: 300;
+  }
+
+  /* ---------- 中間CTAバナー ---------- */
+  .cta-banner {
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: clamp(56px, 8vw, 96px) 24px;
+  }
+
+  .cta-banner h2 {
+    color: var(--white);
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    margin-bottom: 16px;
+  }
+
+  .cta-banner p {
+    color: rgba(255, 255, 255, 0.82);
+    font-weight: 300;
+    margin-bottom: 36px;
+  }
+
+  /* ---------- カウンセリングの流れ ---------- */
+  .flow-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    position: relative;
+  }
+
+  .flow-step {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 40px 28px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(26, 43, 76, 0.06);
+    position: relative;
+  }
+
+  .flow-step .step-num {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: var(--navy);
+    color: var(--white);
+    font-weight: 900;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .flow-step .step-duration {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--navy);
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+  }
+
+  .flow-step h3 {
+    font-size: 1.05rem;
+    margin-bottom: 12px;
+  }
+
+  .flow-step p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    font-weight: 300;
+  }
+
+  .flow-arrow {
+    display: none;
+  }
+
+  @media (min-width: 901px) {
+    .flow-step:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      top: 48px;
+      right: -32px;
+      width: 32px;
+      height: 2px;
+      background: rgba(26, 43, 76, 0.15);
+    }
+  }
+
+  /* ---------- トレーナー紹介 ---------- */
+  .trainers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+
+  .trainer-card {
+    text-align: center;
+  }
+
+  .trainer-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 24px;
+    box-shadow: 0 12px 30px rgba(26, 43, 76, 0.14);
+  }
+
+  .trainer-card .role {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+  }
+
+  .trainer-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 6px;
+  }
+
+  .trainer-card .cred {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+  }
+
+  .trainer-card .comment {
+    font-size: 1rem;
+    color: var(--text);
+    font-weight: 300;
+    padding: 0 8px;
+  }
+
+  /* ---------- お客様の声 / ビフォーアフター ---------- */
+  .voices {
+    background: var(--navy);
+    color: var(--white);
+  }
+
+  .voices .section-head h2 { color: var(--white); }
+  .voices .section-head p { color: rgba(255, 255, 255, 0.75); }
+  .voices .section-head .eyebrow { color: var(--accent-light); }
+
+  .ba-wrap {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: clamp(48px, 7vw, 84px);
+  }
+
+  .ba-block {
+    position: relative;
+    border-radius: var(--radius);
+    overflow: hidden;
+    aspect-ratio: 4 / 5;
+    background: linear-gradient(160deg, var(--navy-light), var(--navy));
+    display: flex;
+    align-items: flex-end;
+    padding: 24px;
+  }
+
+  .ba-block .ba-tag {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 8px 20px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+  }
+
+  .voice-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+
+  .voice-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius);
+    padding: 36px 30px;
+  }
+
+  .voice-card .quote {
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.9;
+    margin-bottom: 24px;
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+  .voice-card .who {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    padding-top: 18px;
+  }
+
+  .voice-card .avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    flex: none;
+  }
+
+  .voice-card .who .name { font-weight: 700; font-size: 0.95rem; }
+  .voice-card .who .meta { font-size: 0.8rem; color: rgba(255, 255, 255, 0.65); }
+
+  /* ---------- 料金プラン ---------- */
+  .plans-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+
+  .plan-card {
+    border: 1px solid rgba(26, 43, 76, 0.12);
+    border-radius: var(--radius);
+    padding: 40px 28px;
+    text-align: center;
+    background: var(--white);
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .plan-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(26, 43, 76, 0.1);
+  }
+
+  .plan-card.is-recommend {
+    border: 2px solid var(--accent);
+  }
+
+  .plan-badge {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--accent);
+    color: var(--white);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 6px 18px;
+    border-radius: 999px;
+    letter-spacing: 0.05em;
+  }
+
+  .plan-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+  }
+
+  .plan-card .price {
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .plan-card .price span {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--text-muted);
+  }
+
+  .plan-card .price-note {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 28px;
+  }
+
+  .plan-card ul {
+    list-style: none;
+    margin: 0 0 32px;
+    padding: 0;
+    text-align: left;
+    display: grid;
+    gap: 12px;
+  }
+
+  .plan-card ul li {
+    font-size: 0.9rem;
+    color: var(--text);
+    font-weight: 300;
+    display: flex;
+    gap: 10px;
+  }
+
+  .plan-card ul li::before {
+    content: "✓";
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  .plan-cta {
+    display: inline-block;
+    width: 100%;
+    background: transparent;
+    color: var(--navy);
+    font-weight: 700;
+    padding: 14px 0;
+    border: 1px solid var(--navy);
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.25s ease, color 0.25s ease;
+  }
+
+  .plan-card.is-recommend .plan-cta {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--white);
+  }
+
+  .plan-cta:hover {
+    background: var(--navy);
+    color: var(--white);
+  }
+
+  .plan-card.is-recommend .plan-cta:hover {
+    background: var(--accent-light);
+    border-color: var(--accent-light);
+  }
+
+  /* ---------- FAQ ---------- */
+  .faq { background: var(--bg-soft); }
+
+  .faq-list {
+    max-width: 760px;
+    margin: 0 auto;
+    display: grid;
+    gap: 16px;
+  }
+
+  .faq-item {
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 16px rgba(26, 43, 76, 0.06);
+    overflow: hidden;
+  }
+
+  .faq-q {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 22px 56px 22px 24px;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--navy);
+    position: relative;
+    font-family: inherit;
+  }
+
+  .faq-q::before {
+    content: "Q";
+    color: var(--accent);
+    margin-right: 12px;
+    font-weight: 900;
+  }
+
+  .faq-q::after {
+    content: "+";
+    position: absolute;
+    right: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.4rem;
+    font-weight: 300;
+    color: var(--accent);
+    transition: transform 0.3s ease;
+  }
+
+  .faq-item.is-open .faq-q::after {
+    transform: translateY(-50%) rotate(135deg);
+  }
+
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, padding 0.35s ease;
+    padding: 0 24px;
+  }
+
+  .faq-a p {
+    font-size: 1rem;
+    color: var(--text-muted);
+    font-weight: 300;
+    padding-bottom: 24px;
+  }
+
+  .faq-item.is-open .faq-a {
+    max-height: 320px;
+  }
+
+  /* ---------- 申し込みフォーム ---------- */
+  .form-section {
+    background: var(--white);
+  }
+
+  .form-wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    background: var(--bg-soft);
+    border-radius: var(--radius);
+    padding: clamp(32px, 6vw, 56px);
+  }
+
+  .form-group {
+    margin-bottom: 22px;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+
+  label .req {
+    color: var(--accent);
+    font-weight: 700;
+    margin-left: 4px;
+    font-size: 0.78rem;
+  }
+
+  input, select {
+    width: 100%;
+    padding: 13px 14px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    font-weight: 300;
+    border: 1px solid rgba(26, 43, 76, 0.2);
+    border-radius: 4px;
+    background: var(--white);
+    color: var(--text);
+  }
+
+  input:focus, select:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(230, 126, 34, 0.14);
+  }
+
+  .field-error {
+    display: none;
+    font-size: 0.78rem;
+    color: #C0392B;
+    margin-top: 6px;
+    font-weight: 400;
+  }
+
+  .form-group.has-error input,
+  .form-group.has-error select {
+    border-color: #C0392B;
+  }
+
+  .form-group.has-error .field-error {
+    display: block;
+  }
+
+  .form-submit {
+    width: 100%;
+    margin-top: 12px;
+    text-align: center;
+  }
+
+  .form-note {
+    text-align: center;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-top: 16px;
+  }
+
+  .form-success {
+    display: none;
+    text-align: center;
+    padding: 40px 16px;
+  }
+
+  .form-success.is-visible { display: block; }
+  .form-wrap.is-submitted .form-fields { display: none; }
+
+  .form-success .icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 24px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: var(--white);
+    font-size: 1.6rem;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .form-success h3 {
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+  }
+
+  .form-success p {
+    color: var(--text-muted);
+    font-weight: 300;
+    font-size: 0.92rem;
+  }
+
+  /* ---------- フッター ---------- */
+  footer {
+    background: var(--navy);
+    color: rgba(255, 255, 255, 0.7);
+    padding: 56px 24px 32px;
+    text-align: center;
+    font-size: 0.85rem;
+  }
+
+  footer .footer-brand {
+    color: var(--white);
+    font-weight: 900;
+    font-size: 1.1rem;
+    letter-spacing: 0.05em;
+    margin-bottom: 16px;
+  }
+
+  footer .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+  }
+
+  footer .footer-links a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+  }
+
+  footer .footer-links a:hover { color: var(--white); }
+
+  footer .copyright {
+    margin-top: 20px;
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 0.78rem;
+  }
+
+  /* ---------- レスポンシブ ---------- */
+  @media (max-width: 900px) {
+    .reasons-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+    .trainers-grid { grid-template-columns: 1fr; max-width: 360px; margin: 0 auto; }
+    .voice-grid { grid-template-columns: 1fr; }
+    .plans-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+    .flow-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+    .service-layout { grid-template-columns: 1fr; }
+    .service-layout .service-image { order: -1; }
+  }
+
+  @media (max-width: 640px) {
+    .hero { min-height: 0; background-position: 10% center; }
+    .hero-inner { padding: 140px 24px 0; }
+    .hero-inner .lead { margin-bottom: 4px; }
+    .hero-stats { margin-top: 0; }
+    .pain-grid { grid-template-columns: 1fr; }
+    .reasons-grid { grid-template-columns: 1fr; }
+    .ba-wrap { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    :root { --section-pad: 64px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= ファーストビュー ================= -->
+<header class="hero" id="hero">
+  <span class="brand-mark">BODY SHIFT Online</span>
+  <nav class="site-nav">
+    <button type="button" class="nav-toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="navList">☰</button>
+    <ul class="nav-list" id="navList">
+      <li><a href="#service">サービス</a></li>
+      <li><a href="#reasons">選ばれる理由</a></li>
+      <li><a href="#trainers">トレーナー</a></li>
+      <li><a href="#voices">お客様の声</a></li>
+      <li><a href="#plans">料金</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#counseling-form" class="nav-cta">無料相談</a></li>
+    </ul>
+  </nav>
+  <div class="hero-inner">
+    <span class="eyebrow">オンラインパーソナルトレーニング</span>
+    <h1>通わない。<br>だから、続く。</h1>
+    <p class="lead">
+      自宅から、あなた専属のトレーナーと。<br>
+      科学的メソッドで、忙しい40代の体が変わる。
+    </p>
+    <a href="#counseling-form" class="btn-cta">まずは無料で相談する</a>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">3,000人+</div>
+        <div class="stat-label">累計受講者突破</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">95%</div>
+        <div class="stat-label">目標達成率</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= 実績バッジ ================= -->
+<section class="stats-bar">
+  <div class="container">
+    <div class="stats-bar-inner">
+      <div class="stat-badge">
+        <span class="num">3,000人+</span>
+        <span class="label">累計受講者突破</span>
+      </div>
+      <div class="stat-badge">
+        <span class="num">95%</span>
+        <span class="label">目標達成率</span>
+      </div>
+      <div class="stat-badge">
+        <span class="num">98%</span>
+        <span class="label">満足度</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 悩み共感 ================= -->
+<section class="section pain" id="pain">
+  <div class="container">
+    <div class="section-head fade-in">
+      <span class="eyebrow">SYMPATHY</span>
+      <h2>こんなお悩み、ありませんか？</h2>
+      <p>忙しく働く40代だからこそ、体の変化を後回しにしがちです。</p>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card fade-in">
+        <span class="mark">01</span>
+        <p>階段を少し上っただけで、息が切れるようになった。</p>
+      </div>
+      <div class="pain-card fade-in">
+        <span class="mark">02</span>
+        <p>若い頃と同じ生活をしているのに、体型が戻りにくくなった。</p>
+      </div>
+      <div class="pain-card fade-in">
+        <span class="mark">03</span>
+        <p>ジムに通いたい気持ちはあるが、時間にも気力にも余裕がない。</p>
+      </div>
+      <div class="pain-card fade-in">
+        <span class="mark">04</span>
+        <p>何から始めればいいのか分からず、結局そのままにしている。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= サービス紹介 ================= -->
+<section class="section service" id="service">
+  <div class="container">
+    <div class="service-layout">
+      <div class="service-image fade-in">
+        <img src="assets/images/studio.png" alt="ヨガマットとダンベルが置かれた、整理された自宅トレーニング空間">
+      </div>
+      <div class="fade-in">
+        <span class="eyebrow" style="color:#CCCCCC; font-weight:700; letter-spacing:0.1em; font-size:0.8rem;">ABOUT SERVICE</span>
+        <h2 style="font-size:clamp(1.5rem, 3vw, 2.1rem); margin-top:14px;">
+          自宅にいながら、専属トレーナーの<br>本気の指導を。
+        </h2>
+        <p style="margin-top:20px; color:var(--text-muted); font-weight:300;">
+          BODY SHIFT Onlineは、オンラインで完結するパーソナルトレーニングサービスです。
+          ジムに行く時間がなくても、専属トレーナーが一人ひとりの体力・生活リズムに合わせて
+          科学的根拠に基づいたプログラムを設計。忙しい40代でも、無理なく続けられます。
+        </p>
+        <div class="service-points">
+          <div class="service-point">
+            <span class="num">01</span>
+            <div>
+              <h4>オンライン完結</h4>
+              <p>自宅からスマホやPCで受講。移動時間ゼロで続けられます。</p>
+            </div>
+          </div>
+          <div class="service-point">
+            <span class="num">02</span>
+            <div>
+              <h4>専属トレーナー制</h4>
+              <p>毎回同じトレーナーが担当し、体の変化に合わせて指導します。</p>
+            </div>
+          </div>
+          <div class="service-point">
+            <span class="num">03</span>
+            <div>
+              <h4>科学的根拠に基づくプログラム</h4>
+              <p>運動生理学のデータをもとに、無理のない負荷で結果を出します。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 選ばれる理由 ================= -->
+<section class="section reasons" style="background:var(--bg-soft);" id="reasons">
+  <div class="container">
+    <div class="section-head fade-in">
+      <span class="eyebrow">WHY US</span>
+      <h2>BODY SHIFT Online が選ばれる3つの理由</h2>
+      <p>忙しい40代の会社員が、無理なく成果を出せる仕組みがあります。</p>
+    </div>
+    <div class="reasons-grid">
+      <div class="reason-card fade-in">
+        <span class="icon">1</span>
+        <h3>心拍数管理×科学的根拠</h3>
+        <p>最大心拍数の50〜70%を目安にした負荷設定で、平均12週間で体脂肪率マイナス4.2%という結果につながっています。</p>
+      </div>
+      <div class="reason-card fade-in">
+        <span class="icon">2</span>
+        <h3>1回30分、移動時間ゼロ</h3>
+        <p>始業前や昼休みでも実施できる30分セッション。通学型と比べて、平均継続率は91%です。</p>
+      </div>
+      <div class="reason-card fade-in">
+        <span class="icon">3</span>
+        <h3>同じトレーナーが平均2.3年伴走</h3>
+        <p>担当制のため引き継ぎロスがなく、繁忙期や体調に合わせて毎回メニューを見直します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 中間CTA ================= -->
+<section class="cta-banner fade-in">
+  <div class="container">
+    <h2>まずは、あなたの体の状態を知ることから。</h2>
+    <p>無料カウンセリングでは、現在の体力や生活リズムをヒアリングし、最適なプランをご提案します。</p>
+    <a href="#counseling-form" class="btn-cta">まずは無料で相談する</a>
+  </div>
+</section>
+
+<!-- ================= トレーナー紹介 ================= -->
+<section class="section trainers" id="trainers">
+  <div class="container">
+    <div class="section-head fade-in">
+      <span class="eyebrow">TRAINERS</span>
+      <h2>あなたを支える専属トレーナー</h2>
+      <p>資格を持つプロのトレーナーが、マンツーマンで伴走します。</p>
+    </div>
+    <div class="trainers-grid">
+      <div class="trainer-card fade-in">
+        <img src="assets/images/trainer-1.png" alt="トレーナー 佐藤健太のポートレート">
+        <span class="role">シニアトレーナー</span>
+        <h3>佐藤 健太</h3>
+        <p class="cred">NSCA-CPT / 指導歴12年</p>
+        <p class="comment">「年齢を言い訳にしない体づくりを、一緒に実現しましょう。」</p>
+      </div>
+      <div class="trainer-card fade-in">
+        <img src="assets/images/trainer-2.png" alt="トレーナー 田中美咲のポートレート">
+        <span class="role">パーソナルトレーナー</span>
+        <h3>田中 美咲</h3>
+        <p class="cred">健康運動指導士 / 指導歴8年</p>
+        <p class="comment">「無理なく続けられるペースを、一緒に見つけていきます。」</p>
+      </div>
+      <div class="trainer-card fade-in">
+        <img src="assets/images/trainer-3.png" alt="トレーナー 鈴木大輔のポートレート">
+        <span class="role">パーソナルトレーナー</span>
+        <h3>鈴木 大輔</h3>
+        <p class="cred">NASM-CPT / 指導歴10年</p>
+        <p class="comment">「忙しい方こそ、効率よく成果が出せるようサポートします。」</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= お客様の声 / ビフォーアフター ================= -->
+<section class="section voices" id="voices">
+  <div class="container">
+    <div class="section-head fade-in">
+      <span class="eyebrow">VOICE &amp; RESULT</span>
+      <h2>お客様の声</h2>
+      <p>同じ悩みを抱えていた40代の会員が、実際に変化を実感しています。</p>
+    </div>
+
+    <div class="ba-wrap">
+      <div class="ba-block fade-in">
+        <span class="ba-tag">BEFORE</span>
+      </div>
+      <div class="ba-block fade-in">
+        <span class="ba-tag">AFTER</span>
+      </div>
+    </div>
+
+    <div class="voice-grid">
+      <div class="voice-card fade-in">
+        <p class="quote">「階段で息切れしていたのが嘘のようです。3ヶ月で体力の違いをはっきり感じました。」</p>
+        <div class="who">
+          <span class="avatar">K</span>
+          <div>
+            <div class="name">K.T様</div>
+            <div class="meta">45歳・会社員（営業職）</div>
+          </div>
+        </div>
+      </div>
+      <div class="voice-card fade-in">
+        <p class="quote">「自宅で完結するので、出張が多い自分でも続けられました。体重より姿勢が変わったのが嬉しいです。」</p>
+        <div class="who">
+          <span class="avatar">M</span>
+          <div>
+            <div class="name">M.S様</div>
+            <div class="meta">48歳・会社員（管理職）</div>
+          </div>
+        </div>
+      </div>
+      <div class="voice-card fade-in">
+        <p class="quote">「運動経験ゼロでしたが、トレーナーが毎回丁寧に見てくれるので不安なく続けられています。」</p>
+        <div class="who">
+          <span class="avatar">Y</span>
+          <div>
+            <div class="name">Y.H様</div>
+            <div class="meta">42歳・会社員（IT関連）</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 声セクション直後CTA ================= -->
+<section class="cta-banner fade-in">
+  <div class="container">
+    <h2>同じ悩みを、あなたも変えられます。</h2>
+    <p>まずは無料カウンセリングで、あなたに合ったプランをご相談ください。</p>
+    <a href="#counseling-form" class="btn-cta">まずは無料で相談する</a>
+  </div>
+</section>
+
+<!-- ================= 料金プラン ================= -->
+<section class="section plans" id="plans">
+  <div class="container">
+    <div class="section-head fade-in">
+      <span class="eyebrow">PLAN</span>
+      <h2>料金プラン</h2>
+      <p>ライフスタイルに合わせて、無理のないプランをお選びいただけます。</p>
+    </div>
+    <div class="plans-grid">
+      <div class="plan-card fade-in">
+        <h3>ライトプラン</h3>
+        <div class="price">¥19,800<span>/月</span></div>
+        <p class="price-note">月4回（週1回）セッション</p>
+        <ul>
+          <li>専属トレーナーによる指導</li>
+          <li>オンラインセッション 月4回</li>
+          <li>食事アドバイス（簡易）</li>
+        </ul>
+        <a href="#counseling-form" class="plan-cta">このプランを相談する</a>
+      </div>
+      <div class="plan-card is-recommend fade-in">
+        <span class="plan-badge">おすすめ</span>
+        <h3>スタンダードプラン</h3>
+        <div class="price">¥34,800<span>/月</span></div>
+        <p class="price-note">月8回（週2回）セッション</p>
+        <ul>
+          <li>専属トレーナーによる指導</li>
+          <li>オンラインセッション 月8回</li>
+          <li>食事アドバイス（詳細）</li>
+          <li>チャットでの日次サポート</li>
+        </ul>
+        <a href="#counseling-form" class="plan-cta">このプランを相談する</a>
+      </div>
+      <div class="plan-card fade-in">
+        <h3>プレミアムプラン</h3>
+        <div class="price">¥52,800<span>/月</span></div>
+        <p class="price-note">月12回（週3回）セッション</p>
+        <ul>
+          <li>専属トレーナーによる指導</li>
+          <li>オンラインセッション 月12回</li>
+          <li>食事アドバイス（個別設計）</li>
+          <li>チャットでの日次サポート</li>
+          <li>体組成データの詳細分析</li>
+        </ul>
+        <a href="#counseling-form" class="plan-cta">このプランを相談する</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 無料カウンセリングの流れ ================= -->
+<section class="section flow" id="flow">
+  <div class="container">
+    <div class="section-head fade-in">
+      <span class="eyebrow">FLOW</span>
+      <h2>無料カウンセリングの流れ</h2>
+      <p>ご相談から体験、プランのご提案まで、最短1回でご案内します。</p>
+    </div>
+    <div class="flow-grid">
+      <div class="flow-step fade-in">
+        <span class="step-num">1</span>
+        <span class="step-duration">30分</span>
+        <h3>ヒアリング</h3>
+        <p>現在の体力や生活リズム、お悩みや目標をじっくりお伺いします。</p>
+      </div>
+      <div class="flow-step fade-in">
+        <span class="step-num">2</span>
+        <span class="step-duration">30分</span>
+        <h3>体験トレーニング</h3>
+        <p>実際にオンラインでのトレーニングを体験し、雰囲気を確かめていただけます。</p>
+      </div>
+      <div class="flow-step fade-in">
+        <span class="step-num">3</span>
+        <span class="step-duration">ご提案</span>
+        <h3>プランのご提案</h3>
+        <p>ヒアリング内容をもとに、無理のない最適なプランをご提案します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= よくある質問 ================= -->
+<section class="section faq" id="faq">
+  <div class="container">
+    <div class="section-head fade-in">
+      <span class="eyebrow">FAQ</span>
+      <h2>よくある質問</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item fade-in">
+        <button class="faq-q" type="button">運動経験がなくても大丈夫ですか？</button>
+        <div class="faq-a">
+          <p>はい、問題ありません。多くの会員様が運動未経験からスタートしています。現在の体力レベルに合わせてトレーナーがメニューを調整しますので、無理なく始められます。</p>
+        </div>
+      </div>
+      <div class="faq-item fade-in">
+        <button class="faq-q" type="button">仕事が不規則で時間が読めませんが続けられますか？</button>
+        <div class="faq-a">
+          <p>オンライン完結のため、移動時間がかからず、スケジュールの調整もしやすいのが特徴です。セッション日時は柔軟に相談いただけます。</p>
+        </div>
+      </div>
+      <div class="faq-item fade-in">
+        <button class="faq-q" type="button">オンラインで本当に効果はありますか？</button>
+        <div class="faq-a">
+          <p>科学的根拠に基づいたプログラムと、専属トレーナーによるマンツーマンの伴走により、通学型のパーソナルトレーニングと同等の効果を目指せます。実際に累計3,000人以上の実績があります。</p>
+        </div>
+      </div>
+      <div class="faq-item fade-in">
+        <button class="faq-q" type="button">どんな機材が必要ですか？</button>
+        <div class="faq-a">
+          <p>基本的にはヨガマットがあれば十分です。プランや目標に応じて、ダンベルなど簡単な器具をご案内する場合がありますが、高額な機材購入は不要です。</p>
+        </div>
+      </div>
+      <div class="faq-item fade-in">
+        <button class="faq-q" type="button">無料カウンセリングだけの参加は可能ですか？</button>
+        <div class="faq-a">
+          <p>もちろん可能です。カウンセリングのみで契約を強制することはございません。まずは現在のお悩みや目標をお聞かせください。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 無料カウンセリング申し込みフォーム ================= -->
+<section class="section form-section" id="counseling-form">
+  <div class="container">
+    <div class="section-head fade-in">
+      <span class="eyebrow">FREE COUNSELING</span>
+      <h2>無料カウンセリングのお申し込み</h2>
+      <p>まずはお気軽に、現在のお悩みや目標をお聞かせください。<br>専属スタッフより折り返しご連絡いたします。</p>
+    </div>
+
+    <div class="form-wrap fade-in" id="formWrap">
+      <form id="counselingForm" class="form-fields" novalidate>
+        <div class="form-row">
+          <div class="form-group" id="group-name">
+            <label for="name">お名前<span class="req">必須</span></label>
+            <input type="text" id="name" name="name" placeholder="例）山田 太郎" autocomplete="name">
+            <p class="field-error">お名前を入力してください。</p>
+          </div>
+          <div class="form-group" id="group-age">
+            <label for="age">年齢</label>
+            <input type="number" id="age" name="age" placeholder="例）45" min="18" max="100" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group" id="group-email">
+            <label for="email">メールアドレス<span class="req">必須</span></label>
+            <input type="email" id="email" name="email" placeholder="例）example@mail.com" autocomplete="email">
+            <p class="field-error">正しいメールアドレスを入力してください。</p>
+          </div>
+          <div class="form-group" id="group-phone">
+            <label for="phone">電話番号<span class="req">必須</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="例）090-1234-5678" autocomplete="tel">
+            <p class="field-error">正しい電話番号を入力してください。</p>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group" id="group-date">
+            <label for="desiredDate">希望日</label>
+            <input type="date" id="desiredDate" name="desiredDate" autocomplete="off">
+          </div>
+          <div class="form-group" id="group-time">
+            <label for="desiredTime">希望時間帯</label>
+            <select id="desiredTime" name="desiredTime">
+              <option value="">選択してください</option>
+              <option value="morning">午前（9:00〜12:00）</option>
+              <option value="afternoon">午後（13:00〜17:00）</option>
+              <option value="evening">夜（18:00〜21:00）</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-submit">
+          <button type="submit" class="btn-cta" style="width:100%;">まずは無料で相談する</button>
+          <p class="form-note">ご入力いただいた情報は、カウンセリングのご連絡以外には使用いたしません。</p>
+        </div>
+      </form>
+
+      <div class="form-success" id="formSuccess">
+        <span class="icon">✓</span>
+        <h3>お申し込みありがとうございます</h3>
+        <p>内容を確認の上、担当スタッフより2営業日以内にご連絡いたします。<br>今しばらくお待ちください。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= フッター ================= -->
+<footer>
+  <div class="footer-brand">BODY SHIFT Online</div>
+  <div class="footer-links">
+    <a href="#">会社概要</a>
+    <a href="#">プライバシーポリシー</a>
+    <a href="#">特定商取引法に基づく表記</a>
+    <a href="#">お問い合わせ</a>
+  </div>
+  <div class="copyright">&copy; 2026 BODY SHIFT Online. All Rights Reserved.</div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- スクロール連動フェードイン ---------- */
+  var fadeEls = document.querySelectorAll(".fade-in");
+
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        var el = entry.target;
+        var parent = el.parentElement;
+        var siblingIndex = Array.prototype.indexOf.call(parent.children, el);
+        var delay = Math.min(siblingIndex, 5) * 0.08;
+        el.style.transitionDelay = delay + "s";
+        el.classList.add("is-visible");
+        observer.unobserve(el);
+      }
+    });
+  }, { threshold: 0.15, rootMargin: "0px 0px -40px 0px" });
+
+  fadeEls.forEach(function (el) { observer.observe(el); });
+
+  /* ---------- ハンバーガーメニュー ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var navList = document.getElementById("navList");
+
+  function setNavOpen(isOpen) {
+    navList.classList.toggle("is-open", isOpen);
+    navToggle.setAttribute("aria-expanded", String(isOpen));
+    navToggle.textContent = isOpen ? "✕" : "☰";
+  }
+
+  navToggle.addEventListener("click", function () {
+    setNavOpen(!navList.classList.contains("is-open"));
+  });
+
+  navList.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      setNavOpen(false);
+    });
+  });
+
+  /* ---------- FAQアコーディオン ---------- */
+  var faqItems = document.querySelectorAll(".faq-item");
+  faqItems.forEach(function (item) {
+    var btn = item.querySelector(".faq-q");
+    btn.addEventListener("click", function () {
+      var isOpen = item.classList.contains("is-open");
+      faqItems.forEach(function (other) {
+        other.classList.remove("is-open");
+        other.querySelector(".faq-q").setAttribute("aria-expanded", "false");
+      });
+      if (!isOpen) {
+        item.classList.add("is-open");
+        btn.setAttribute("aria-expanded", "true");
+      }
+    });
+    btn.setAttribute("aria-expanded", "false");
+  });
+
+  /* ---------- フォームバリデーション & 送信 ---------- */
+  var form = document.getElementById("counselingForm");
+  var formWrap = document.getElementById("formWrap");
+  var formSuccess = document.getElementById("formSuccess");
+
+  var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  var phonePattern = /^[0-9\-()+\s]{9,15}$/;
+
+  function setError(groupId, hasError) {
+    var group = document.getElementById(groupId);
+    group.classList.toggle("has-error", hasError);
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    var name = document.getElementById("name").value.trim();
+    var email = document.getElementById("email").value.trim();
+    var phone = document.getElementById("phone").value.trim();
+
+    var nameValid = name.length > 0;
+    var emailValid = emailPattern.test(email);
+    var phoneValid = phonePattern.test(phone);
+
+    setError("group-name", !nameValid);
+    setError("group-email", !emailValid);
+    setError("group-phone", !phoneValid);
+
+    if (!nameValid || !emailValid || !phoneValid) {
+      var firstError = form.querySelector(".has-error");
+      if (firstError) {
+        firstError.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+      return;
+    }
+
+    formWrap.classList.add("is-submitted");
+    formSuccess.classList.add("is-visible");
+    formSuccess.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+})();
+</script>
+
+</body>
+</html>
