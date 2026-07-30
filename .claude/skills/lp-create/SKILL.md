@@ -44,11 +44,11 @@ description: BODY SHIFT OnlineのランディングページをHTML/CSS/JSで作
 **ユーザーへの確認は不要。プリセットを選定して自動実行すること。**
 
 ```bash
-python body-shift-lp/scripts/lp-image-create.py \
+python lp/scripts/lp-image-create.py \
   --preset ＜hero/portrait/section-bg/icon/ogpのいずれか＞ \
   --style ＜photo-realistic/warm/professional/minimal/brightのいずれか＞ \
   --prompt "＜画像内容の説明＞" \
-  --output "body-shift-lp/assets/images/＜ファイル名＞.png"
+  --output "lp/assets/images/＜ファイル名＞.png"
 ```
 
 - 試作・検討段階の画像は`.workspace/`に出力する
