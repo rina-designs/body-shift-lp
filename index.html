@@ -685,8 +685,10 @@
   /* ---------- 料金プラン ---------- */
   .plans-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 28px;
+    max-width: 720px;
+    margin: 0 auto;
   }
 
   .plan-card {
@@ -1329,8 +1331,8 @@
     </div>
     <div class="plans-grid">
       <div class="plan-card fade-in">
-        <h3>ライトプラン</h3>
-        <div class="price">¥19,800<span>/月</span></div>
+        <h3>スタンダードプラン</h3>
+        <div class="price">¥9,800<span>/月</span></div>
         <p class="price-note">月4回（週1回）セッション</p>
         <ul>
           <li>専属トレーナーによる指導</li>
@@ -1341,27 +1343,14 @@
       </div>
       <div class="plan-card is-recommend fade-in">
         <span class="plan-badge">おすすめ</span>
-        <h3>スタンダードプラン</h3>
-        <div class="price">¥34,800<span>/月</span></div>
+        <h3>プレミアムプラン</h3>
+        <div class="price">¥19,800<span>/月</span></div>
         <p class="price-note">月8回（週2回）セッション</p>
         <ul>
           <li>専属トレーナーによる指導</li>
           <li>オンラインセッション 月8回</li>
           <li>食事アドバイス（詳細）</li>
           <li>チャットでの日次サポート</li>
-        </ul>
-        <a href="#counseling-form" class="plan-cta">このプランを相談する</a>
-      </div>
-      <div class="plan-card fade-in">
-        <h3>プレミアムプラン</h3>
-        <div class="price">¥52,800<span>/月</span></div>
-        <p class="price-note">月12回（週3回）セッション</p>
-        <ul>
-          <li>専属トレーナーによる指導</li>
-          <li>オンラインセッション 月12回</li>
-          <li>食事アドバイス（個別設計）</li>
-          <li>チャットでの日次サポート</li>
-          <li>体組成データの詳細分析</li>
         </ul>
         <a href="#counseling-form" class="plan-cta">このプランを相談する</a>
       </div>
